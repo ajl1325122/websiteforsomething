@@ -4,6 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>1NF | Official Website</title>
 
 <style>
@@ -55,7 +56,7 @@ nav a:hover {
 
 section {
     padding: 85px 10%;
-    scroll-margin-top: 65px;
+    scroll-margin-top: 75px;
 }
 
 .hero {
@@ -150,12 +151,70 @@ section {
 
 input {
     width: 100%;
-    padding: 13px;
+    padding: 14px;
     background: #142137;
     border: 1px solid #334155;
     border-radius: 5px;
     color: white;
     margin-bottom: 20px;
+    font-size: 15px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #3b82f6;
+}
+
+.personnel-member {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 0;
+    border-bottom: 1px solid #263650;
+}
+
+.personnel-avatar {
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    object-fit: cover;
+    background: #263650;
+    flex-shrink: 0;
+}
+
+.personnel-initial {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #60a5fa;
+    font-weight: bold;
+    font-size: 19px;
+}
+
+.personnel-name {
+    color: #e5e7eb;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.personnel-profile {
+    display: block;
+    text-decoration: none;
+}
+
+.personnel-profile:hover .personnel-name {
+    color: #60a5fa;
+}
+
+.personnel-count {
+    color: #64748b;
+    font-size: 12px;
+    margin-top: 15px;
+}
+
+.loading {
+    color: #94a3b8;
+    padding: 20px 0;
 }
 
 footer {
@@ -201,8 +260,11 @@ footer {
         <a href="#personnel">Personnel</a>
         <a href="#news">News</a>
         <a href="#apply">Apply</a>
+        <a href="#contact">Contact</a>
     </nav>
 </header>
+
+<!-- HOMEPAGE -->
 
 <section class="hero" id="home">
     <h1>1NF</h1>
@@ -218,6 +280,8 @@ footer {
     <a href="#about" class="btn">DISCOVER 1NF</a>
 </section>
 
+<!-- ABOUT -->
+
 <section id="about">
     <h2 class="section-title">ABOUT 1NF</h2>
 
@@ -229,22 +293,35 @@ footer {
     </p>
 
     <div class="cards">
+
         <div class="card">
             <h3>Discipline</h3>
-            <p>Maintaining professional conduct and following organizational standards.</p>
+            <p>
+                Maintaining professional conduct and
+                following organizational standards.
+            </p>
         </div>
 
         <div class="card">
             <h3>Commitment</h3>
-            <p>Encouraging members to remain active and contribute to 1NF.</p>
+            <p>
+                Encouraging members to remain active
+                and contribute to 1NF.
+            </p>
         </div>
 
         <div class="card">
             <h3>Teamwork</h3>
-            <p>Working together to strengthen our organization and community.</p>
+            <p>
+                Working together to strengthen our
+                organization and community.
+            </p>
         </div>
+
     </div>
 </section>
+
+<!-- RANK STRUCTURE -->
 
 <section id="ranks">
     <h2 class="section-title">RANK STRUCTURE</h2>
@@ -254,6 +331,7 @@ footer {
     </p>
 
     <div class="cards">
+
         <div class="card rank">
             <h3>Infantryman</h3>
             <p>Entry-level personnel rank.</p>
@@ -268,12 +346,16 @@ footer {
             <h3>Specialist</h3>
             <p>Personnel who demonstrate experience and dedication.</p>
         </div>
+
     </div>
 </section>
 
+<!-- PERSONNEL DIRECTORY -->
 
 <section id="personnel">
+
     <h2 class="section-title">NAVAL PERSONNEL DIRECTORY</h2>
+
     <p class="subtitle">
         Official directory of assigned 1NF Naval Service personnel.
     </p>
@@ -285,11 +367,18 @@ footer {
         oninput="searchPersonnel()"
     >
 
+    <div id="personnel-status" class="loading">
+        Loading personnel directory...
+    </div>
+
     <div id="personnel-list"></div>
+
 </section>
 
+<!-- ANNOUNCEMENTS -->
 
 <section id="news">
+
     <h2 class="section-title">LATEST ANNOUNCEMENTS</h2>
 
     <p class="subtitle">
@@ -297,27 +386,41 @@ footer {
     </p>
 
     <div class="cards">
+
         <div class="card">
             <div class="news-date">ORGANIZATION UPDATE</div>
             <h3>Welcome to 1NF</h3>
-            <p>Welcome to the official 1NF website. Check back for future updates.</p>
+            <p>
+                Welcome to the official 1NF website.
+                Check back for future updates.
+            </p>
         </div>
 
         <div class="card">
             <div class="news-date">PERSONNEL</div>
             <h3>Promotions</h3>
-            <p>Keep an eye out for future personnel promotions and announcements.</p>
+            <p>
+                Keep an eye out for future personnel
+                promotions and announcements.
+            </p>
         </div>
 
         <div class="card">
             <div class="news-date">COMMUNITY</div>
             <h3>Upcoming Events</h3>
-            <p>Information about upcoming organizational events will be posted here.</p>
+            <p>
+                Information about upcoming organizational
+                events will be posted here.
+            </p>
         </div>
+
     </div>
 </section>
 
+<!-- APPLICATIONS -->
+
 <section id="apply">
+
     <h2 class="section-title">JOIN 1NF</h2>
 
     <p class="subtitle">
@@ -326,18 +429,26 @@ footer {
     </p>
 
     <div class="card">
+
         <h3>Enlistment Applications</h3>
 
         <p>
-            Applicants should be prepared to follow organizational
-            regulations, remain active, and demonstrate commitment.
+            Applicants should be prepared to follow
+            organizational regulations, remain active,
+            and demonstrate commitment.
         </p>
 
-        <a href="#" class="btn">APPLICATION LINK NEEDED</a>
+        <a href="#" class="btn">
+            APPLICATION LINK NEEDED
+        </a>
+
     </div>
 </section>
 
+<!-- CONTACT -->
+
 <section id="contact">
+
     <h2 class="section-title">CONTACT 1NF</h2>
 
     <p class="subtitle">
@@ -346,6 +457,7 @@ footer {
     </p>
 
     <div class="cards">
+
         <div class="card">
             <h3>Roblox</h3>
             <p>Visit our official Roblox group.</p>
@@ -357,6 +469,7 @@ footer {
             <p>Join our official Discord community.</p>
             <a href="#" class="btn">DISCORD SERVER</a>
         </div>
+
     </div>
 </section>
 
@@ -367,12 +480,20 @@ footer {
 
 <script>
 
+// ======================================
+// 1NF PERSONNEL DATABASE
+// ======================================
+
 const personnel = [
+
     {
         category: "NCO",
+
         ranks: [
+
             {
-                rank: "Petty Officer",
+                rank: "Petty Officers",
+
                 members: [
                     "The_GoofiestGoober8",
                     "SquadSergClanker",
@@ -385,8 +506,10 @@ const personnel = [
                     "accountnj"
                 ]
             },
+
             {
-                rank: "Senior Petty Officer",
+                rank: "Senior Petty Officers",
+
                 members: [
                     "HermanosLuDi",
                     "danx2010",
@@ -398,140 +521,410 @@ const personnel = [
                     "LateriLover900"
                 ]
             },
+
             {
                 rank: "Command Petty Officer",
                 members: []
             }
+
         ]
     },
+
     {
         category: "CO",
+
         ranks: [
+
             {
                 rank: "Ensign",
+
                 members: [
                     "catsforlife907",
                     "ajl13251"
                 ]
             },
+
             {
                 rank: "Lieutenant",
+
                 members: [
                     "jaxon12313"
                 ]
             },
+
             {
                 rank: "Lietenant Commander",
                 members: []
             },
+
             {
                 rank: "Commander",
-                members: ["Acidity35"]
+
+                members: [
+                    "Acidity35"
+                ]
             },
+
             {
                 rank: "Captain",
-                members: ["FloppaMonk"]
+
+                members: [
+                    "FloppaMonk"
+                ]
             },
+
             {
                 rank: "Rear Admiral",
+
                 members: [
                     "Xx_alpha532",
                     "LegoPig12",
                     "MutedPlayer1357"
                 ]
             },
+
             {
                 rank: "Vice Admiral",
-                members: ["Theawkwardcoceo"]
+
+                members: [
+                    "Theawkwardcoceo"
+                ]
             },
+
             {
                 rank: "Admiral",
-                members: ["FredoPlaysMC"]
+
+                members: [
+                    "FredoPlaysMC"
+                ]
             },
+
             {
                 rank: "Inspector General of the Naval Service",
-                members: ["Ugofirst"]
+
+                members: [
+                    "Ugofirst"
+                ]
             },
+
             {
                 rank: "Fleet Admiral",
                 members: []
             },
+
             {
                 rank: "Grand Admiral",
                 members: []
             }
+
         ]
     }
+
 ];
 
+// ======================================
+// ROBLOX AVATAR SYSTEM
+// ======================================
+
+const avatarCache = {};
+
+let avatarLoading = false;
+
+async function loadRobloxAvatars() {
+
+    if (avatarLoading) return;
+
+    avatarLoading = true;
+
+    const usernames = personnel.flatMap(group =>
+        group.ranks.flatMap(rank => rank.members)
+    );
+
+    const uniqueUsernames = [
+        ...new Set(usernames)
+    ];
+
+    const userIds = {};
+
+    try {
+
+        // FIND ROBLOX USER IDS
+
+        for (let i = 0; i < uniqueUsernames.length; i += 10) {
+
+            const batch = uniqueUsernames.slice(i, i + 10);
+
+            const response = await fetch(
+                "https://users.roblox.com/v1/usernames/users",
+                {
+                    method: "POST",
+
+                    headers: {
+                        "Content-Type": "application/json"
+                    },
+
+                    body: JSON.stringify({
+                        usernames: batch,
+                        excludeBannedUsers: false
+                    })
+                }
+            );
+
+            if (!response.ok) {
+                throw new Error("Roblox username lookup failed");
+            }
+
+            const result = await response.json();
+
+            result.data.forEach(user => {
+
+                userIds[user.name.toLowerCase()] = user.id;
+
+            });
+
+        }
+
+        // FIND ROBLOX AVATARS
+
+        const ids = Object.values(userIds);
+
+        for (let i = 0; i < ids.length; i += 100) {
+
+            const batch = ids.slice(i, i + 100);
+
+            const response = await fetch(
+                "https://thumbnails.roblox.com/v1/users/avatar-headshot?userIds=" +
+                batch.join(",") +
+                "&size=150x150&format=Png&isCircular=false"
+            );
+
+            if (!response.ok) {
+                throw new Error("Roblox thumbnail lookup failed");
+            }
+
+            const result = await response.json();
+
+            result.data.forEach(avatar => {
+
+                const username = Object.keys(userIds).find(
+                    name => userIds[name] === avatar.targetId
+                );
+
+                if (username && avatar.imageUrl) {
+
+                    avatarCache[username] = {
+                        id: avatar.targetId,
+                        image: avatar.imageUrl
+                    };
+
+                }
+
+            });
+
+        }
+
+        document.getElementById("personnel-status").textContent =
+            "Personnel directory loaded.";
+
+        renderPersonnel(
+            document.getElementById("search").value
+                .toLowerCase()
+                .trim()
+        );
+
+    } catch (error) {
+
+        console.error("Roblox API Error:", error);
+
+        document.getElementById("personnel-status").textContent =
+            "Roblox avatars could not be loaded. Showing personnel without avatars.";
+
+        renderPersonnel(
+            document.getElementById("search").value
+                .toLowerCase()
+                .trim()
+        );
+
+    } finally {
+
+        avatarLoading = false;
+
+    }
+
+}
+
+// ======================================
+// PERSONNEL DIRECTORY DISPLAY
+// ======================================
+
 function renderPersonnel(filter = "") {
+
     const container = document.getElementById("personnel-list");
+
     container.innerHTML = "";
 
     personnel.forEach(group => {
+
         let cards = "";
 
         group.ranks.forEach(rank => {
+
             const matchingMembers = rank.members.filter(name =>
                 name.toLowerCase().includes(filter)
             );
 
-            const rankMatches = rank.rank.toLowerCase().includes(filter);
+            const rankMatches =
+                rank.rank.toLowerCase().includes(filter);
 
-            if (filter && !rankMatches && matchingMembers.length === 0) {
+            if (
+                filter &&
+                !rankMatches &&
+                matchingMembers.length === 0
+            ) {
                 return;
             }
 
-            const displayedMembers = filter && !rankMatches
-                ? matchingMembers
-                : rank.members;
+            const displayedMembers =
+                filter && !rankMatches
+                    ? matchingMembers
+                    : rank.members;
+
+            let membersHTML = "";
+
+            if (displayedMembers.length > 0) {
+
+                membersHTML = displayedMembers.map(name => {
+
+                    const avatar = avatarCache[name.toLowerCase()];
+
+                    const profileURL = avatar
+                        ? "https://www.roblox.com/users/" +
+                          avatar.id + "/profile"
+                        : "https://www.roblox.com/search/users?keyword=" +
+                          encodeURIComponent(name);
+
+                    const picture = avatar
+
+                        ? `<img
+                            class="personnel-avatar"
+                            src="${avatar.image}"
+                            alt="${name}'s Roblox avatar"
+                            loading="lazy"
+                            onerror="this.style.display='none'"
+                        >`
+
+                        : `<div class="personnel-avatar personnel-initial">
+                            ${name.charAt(0).toUpperCase()}
+                           </div>`;
+
+                    return `
+
+                        <a
+                            class="personnel-profile"
+                            href="${profileURL}"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+
+                            <div class="personnel-member">
+
+                                ${picture}
+
+                                <span class="personnel-name">
+                                    ${name}
+                                </span>
+
+                            </div>
+
+                        </a>
+
+                    `;
+
+                }).join("");
+
+            } else {
+
+                membersHTML = `
+                    <p style="color:#64748b;">
+                        No personnel assigned
+                    </p>
+                `;
+
+            }
 
             cards += `
+
                 <div class="card rank">
+
                     <h3>${rank.rank}</h3>
-                    <p>
-                        ${displayedMembers.length
-                            ? displayedMembers.map(name =>
-                                `<div style="padding:7px 0;border-bottom:1px solid #263650;">
-                                    ${name}
-                                </div>`
-                            ).join("")
-                            : '<span style="color:#64748b;">No personnel assigned</span>'
-                        }
-                    </p>
-                    <p style="margin-top:12px;">
+
+                    ${membersHTML}
+
+                    <p class="personnel-count">
                         Personnel: ${rank.members.length}
                     </p>
+
                 </div>
+
             `;
+
         });
 
         if (cards) {
+
             container.innerHTML += `
-                <h2 style="color:#60a5fa;margin:30px 0 18px;">
+
+                <h2 style="
+                    color:#60a5fa;
+                    margin:30px 0 18px;
+                ">
                     ${group.category}
                 </h2>
+
                 <div class="cards">
                     ${cards}
                 </div>
+
             `;
+
         }
+
     });
 
     if (!container.innerHTML) {
-        container.innerHTML =
-            '<p style="color:#94a3b8;">No personnel found.</p>';
+
+        container.innerHTML = `
+            <p style="color:#94a3b8;">
+                No personnel found.
+            </p>
+        `;
+
     }
+
 }
+
+// ======================================
+// PERSONNEL SEARCH
+// ======================================
 
 function searchPersonnel() {
+
     const query = document.getElementById("search")
-        .value.toLowerCase().trim();
+        .value
+        .toLowerCase()
+        .trim();
 
     renderPersonnel(query);
+
 }
 
+// ======================================
+// START WEBSITE
+// ======================================
+
 renderPersonnel();
+
+loadRobloxAvatars();
 
 </script>
 
