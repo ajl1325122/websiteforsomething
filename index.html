@@ -1,26 +1,392 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My First Website</title>
-    <style>
-        body {
-            background-color: #111827;
-            color: white;
-            font-family: Arial;
-            text-align: center;
-            padding: 50px;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>1NF | Official Website</title>
 
-        h1 {
-            color: #3b82f6;
-        }
-    </style>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #0b1120;
+    color: #e5e7eb;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: #111c30;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #263650;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #60a5fa;
+}
+
+nav {
+    display: flex;
+    gap: 22px;
+}
+
+nav a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #60a5fa;
+}
+
+section {
+    padding: 85px 10%;
+    scroll-margin-top: 65px;
+}
+
+.hero {
+    min-height: 570px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background:
+        linear-gradient(#0b1120df, #0b1120ed),
+        linear-gradient(135deg, #172c49, #0b1120);
+}
+
+.hero h1 {
+    font-size: 65px;
+    letter-spacing: 5px;
+    color: white;
+}
+
+.hero h2 {
+    color: #60a5fa;
+    margin: 15px;
+    letter-spacing: 3px;
+}
+
+.hero p {
+    color: #94a3b8;
+    max-width: 600px;
+    line-height: 1.7;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 28px;
+    background: #2563eb;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #1d4ed8;
+}
+
+.section-title {
+    color: white;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    color: #94a3b8;
+    margin-bottom: 35px;
+    line-height: 1.7;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #142137;
+    padding: 25px;
+    border: 1px solid #263650;
+    border-radius: 8px;
+}
+
+.card h3 {
+    color: #60a5fa;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #94a3b8;
+    line-height: 1.6;
+}
+
+.rank {
+    border-left: 4px solid #3b82f6;
+}
+
+.news-date {
+    color: #64748b;
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+input {
+    width: 100%;
+    padding: 13px;
+    background: #142137;
+    border: 1px solid #334155;
+    border-radius: 5px;
+    color: white;
+    margin-bottom: 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #111c30;
+    color: #64748b;
+    border-top: 1px solid #263650;
+}
+
+@media(max-width: 750px) {
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 14px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    section {
+        padding: 60px 7%;
+    }
+}
+</style>
 </head>
+
 <body>
 
-    <h1>Welcome to My Website!</h1>
-    <p>This is my first website.</p>
+<header>
+    <div class="logo">1NF | OFFICIAL</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#ranks">Ranks</a>
+        <a href="#personnel">Personnel</a>
+        <a href="#news">News</a>
+        <a href="#apply">Apply</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>1NF</h1>
+    <h2>ONE FORCE. ONE STANDARD.</h2>
+
+    <p>
+        Welcome to the official website of 1NF.
+        Learn about our organization, explore our rank
+        structure, meet our personnel, and become part
+        of our community.
+    </p>
+
+    <a href="#about" class="btn">DISCOVER 1NF</a>
+</section>
+
+<section id="about">
+    <h2 class="section-title">ABOUT 1NF</h2>
+
+    <p class="subtitle">
+        1NF is an organized military community built around
+        commitment, activity, discipline, and teamwork.
+        Our goal is to maintain an active and professional
+        community where members can develop and contribute.
+    </p>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Discipline</h3>
+            <p>Maintaining professional conduct and following organizational standards.</p>
+        </div>
+
+        <div class="card">
+            <h3>Commitment</h3>
+            <p>Encouraging members to remain active and contribute to 1NF.</p>
+        </div>
+
+        <div class="card">
+            <h3>Teamwork</h3>
+            <p>Working together to strengthen our organization and community.</p>
+        </div>
+    </div>
+</section>
+
+<section id="ranks">
+    <h2 class="section-title">RANK STRUCTURE</h2>
+
+    <p class="subtitle">
+        Explore the organizational rank hierarchy of 1NF.
+    </p>
+
+    <div class="cards">
+        <div class="card rank">
+            <h3>Infantryman</h3>
+            <p>Entry-level personnel rank.</p>
+        </div>
+
+        <div class="card rank">
+            <h3>Senior Infantryman</h3>
+            <p>Experienced personnel who demonstrate commitment.</p>
+        </div>
+
+        <div class="card rank">
+            <h3>Specialist</h3>
+            <p>Personnel who demonstrate experience and dedication.</p>
+        </div>
+    </div>
+</section>
+
+<section id="personnel">
+    <h2 class="section-title">PERSONNEL DIRECTORY</h2>
+
+    <p class="subtitle">
+        Search through the official 1NF personnel directory.
+    </p>
+
+    <input
+        type="text"
+        id="search"
+        placeholder="Search personnel..."
+        onkeyup="searchPersonnel()"
+    >
+
+    <div class="cards" id="personnel-list">
+        <div class="card">
+            <h3>Colonel FredoPlaysMC</h3>
+            <p>Rank: Colonel</p>
+            <p>Position: Leadership</p>
+        </div>
+    </div>
+</section>
+
+<section id="news">
+    <h2 class="section-title">LATEST ANNOUNCEMENTS</h2>
+
+    <p class="subtitle">
+        Stay informed about the latest organizational updates.
+    </p>
+
+    <div class="cards">
+        <div class="card">
+            <div class="news-date">ORGANIZATION UPDATE</div>
+            <h3>Welcome to 1NF</h3>
+            <p>Welcome to the official 1NF website. Check back for future updates.</p>
+        </div>
+
+        <div class="card">
+            <div class="news-date">PERSONNEL</div>
+            <h3>Promotions</h3>
+            <p>Keep an eye out for future personnel promotions and announcements.</p>
+        </div>
+
+        <div class="card">
+            <div class="news-date">COMMUNITY</div>
+            <h3>Upcoming Events</h3>
+            <p>Information about upcoming organizational events will be posted here.</p>
+        </div>
+    </div>
+</section>
+
+<section id="apply">
+    <h2 class="section-title">JOIN 1NF</h2>
+
+    <p class="subtitle">
+        Interested in becoming part of our organization?
+        Take the first step toward joining 1NF.
+    </p>
+
+    <div class="card">
+        <h3>Enlistment Applications</h3>
+
+        <p>
+            Applicants should be prepared to follow organizational
+            regulations, remain active, and demonstrate commitment.
+        </p>
+
+        <a href="#" class="btn">APPLICATION LINK NEEDED</a>
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">CONTACT 1NF</h2>
+
+    <p class="subtitle">
+        Have questions? Contact the 1NF leadership team
+        through our official community platforms.
+    </p>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Roblox</h3>
+            <p>Visit our official Roblox group.</p>
+            <a href="#" class="btn">ROBLOX GROUP</a>
+        </div>
+
+        <div class="card">
+            <h3>Discord</h3>
+            <p>Join our official Discord community.</p>
+            <a href="#" class="btn">DISCORD SERVER</a>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 1NF | All Rights Reserved.</p>
+    <p>Official 1NF Organization Website</p>
+</footer>
+
+<script>
+function searchPersonnel() {
+    let input = document.getElementById("search")
+        .value.toLowerCase();
+
+    let personnel = document.querySelectorAll(
+        "#personnel-list .card"
+    );
+
+    personnel.forEach(function(person) {
+        person.style.display =
+            person.innerText.toLowerCase().includes(input)
+            ? "block"
+            : "none";
+    });
+}
+</script>
 
 </body>
 </html>
